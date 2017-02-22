@@ -1,2 +1,2 @@
 Welcome to the StripeFS-Ruby wiki!
-[Project Report](files/StripeFS.pdf "StripeFS Project Report PDF")
+[Project Report](StripeFS.pdf "StripeFS Project Report PDF")
